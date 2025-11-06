@@ -13,18 +13,29 @@ import androidx.core.view.WindowInsetsCompat;
 public class MainActivity extends AppCompatActivity {
 
     Button viewButton;
+    Button mainPage;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
-        viewButton = (Button) findViewById(R.id.viewMenu)
+        viewButton = (Button) findViewById(R.id.viewMenu);
 
         viewButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
+                setContentView(R.layout.activity_main2);
 
+            }
+        });
+
+        mainPage = (Button) findViewById(R.id.goBack);
+
+        mainPage.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                setContentView(R.layout.activity_main);
             }
         });
     }

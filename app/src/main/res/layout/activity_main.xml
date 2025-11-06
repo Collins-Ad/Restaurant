@@ -14,19 +14,22 @@
         android:text=
             "The grusty grab! Address: 2000 UnderTheSea drive Bikini, Bottom 67676 Phone: 333-000-FOOD"
         />
+
     <EditText
+        android:id="@+id/Review"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:id="@+id/Review"
         android:hint="Enter your rating"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="50dp" />
 
     <Button
         android:id="@+id/viewMenu"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Menu"
-        tools:layout_editor_absoluteX="52dp"
-        tools:layout_editor_absoluteY="66dp" />
+        tools:layout_editor_absoluteX="151dp"
+        tools:layout_editor_absoluteY="106dp" />
 
     <ImageView
         android:id="@+id/imageView"
